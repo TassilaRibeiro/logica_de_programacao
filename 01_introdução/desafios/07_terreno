@@ -1,0 +1,6 @@
+# CALCULANDO A ÁREA DE UM TERRENO: Representar um problema matemático
+
+print("CÁLCULO DE ÁREA\n")
+print("Largura: 12 metros")
+print("Comprimento: 25 metros")
+print(f"Área total: {12*25} metros")

@@ -1,0 +1,8 @@
+# CONTROLE DE VENDAS DE UMA LOJA: Realizar cálculos simples
+
+print("~ RELATÓRIO DE VENDAS ~\n")
+print(" QUANTIDADE DE MOUSES: 4")
+print(" QUANTIDADE DE TECLADOS: 2")
+print(f"VALOR TOTAL DE MOUSES: R${4*50: .2f}")
+print(f"VALOR TOTAL DE TECLADOS: R${2*80: .2f}")
+print(f"VALOR GERAL DA COMPRA: R${200+160}")

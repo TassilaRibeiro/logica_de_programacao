@@ -1,0 +1,13 @@
+# REPRESENTAÇÃO VISUAL DO PROJETO
+print("="*50)
+print("- SISTEMA DE GERENCIAMENTO DE ESTOQUE DE LIVROS -")
+print("Verificar o inventário do acervo")
+print("Separar os livros de acordo com o estado de conservação:\n")
+print(">Excelente\n>Bom\n>Pequenas avarias\n>Muito danificado\n")
+print("1) Conferir o item")
+print("2) Registrar o item")
+print("3) Alterar o item")
+print("4) Etiquetar")
+print("5) Listar livros para exclusão do acervo")
+print("6) Sair")
+print("="*50)

@@ -1,0 +1,2 @@
+# Exibe uma mensagem de boa noite
+print("Boa noite! Espero que seu dia tenha sido proveitoso! Agora, é hora de descansar, tomar uma sopa quente enquanto assiste uma série e depois, tirar um belo cochilo! Bons sonhos :3")

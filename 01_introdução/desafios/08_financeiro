@@ -1,0 +1,9 @@
+# CONTROLE FINANCEIRO PESSOAL: Utilizar operações de adição e subtração
+
+print("~ CONTROLE FINANCEIRO ~\n")
+print("Saldo inicial: R$ 500,00")
+print("Saldo adicional: R$ 200,00")
+print(f"SALDO TOTAL: R${500+200: .2f}\n")
+print("Saldo incial: R$ 700,00")
+print("Saque: R$ 150,00")
+print(f"SALDO TOTAL: R${700-150: .2f}")
