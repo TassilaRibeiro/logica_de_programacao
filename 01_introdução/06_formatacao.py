@@ -1,0 +1,5 @@
+# ORGANIZAÇÃO VISUAL DAS INFORMAÇÕES
+print("="*30)
+print("_INVENTÁRIO DE LIVROS_")
+print("_QUANTITATIVO DOS LIVROS_")
+print("="*30)

@@ -1,0 +1,9 @@
+# APRESENTANDO UM BOLETIM ESCOLAR: Organizar a saída de informações
+
+print("-"*40)
+print("BOLETIM ESCOLAR\n")
+print("NOME: Tassi Ribeiro")
+print("Português: 10,0")
+print("Matemática: 7,5")
+print("Espanhol: 9,5\n")
+print("-"*40)
