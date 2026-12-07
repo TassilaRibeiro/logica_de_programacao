@@ -1,0 +1,8 @@
+INÍCIO
+
+DEFINIR numero1 = 20
+DEFINIR numero2 = 35
+CALCULAR resultado = numero1 + numero2
+ESCREVER resultado
+
+FIM

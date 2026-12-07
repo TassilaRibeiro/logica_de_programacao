@@ -1,0 +1,8 @@
+INÍCIO
+
+DEFINIR preço = 50
+DEFINIR quantidade = 3
+CALCULAR total = preço * quantidade
+ESCREVER valor total
+
+FIM

@@ -1,0 +1,9 @@
+INÍCIO
+
+DEFINIR saldo = 500
+DEFINIR deposito = 200
+DEFINIR saque = 150
+CALCULAR saldo_final = saldo + deposito - saque
+ESCREVER saldo_final
+
+FIM

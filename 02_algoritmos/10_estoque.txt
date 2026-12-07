@@ -1,0 +1,13 @@
+INÍCIO
+
+DEFINIR produto = "Mouse USB"
+DEFINIR estoque_inicial = 20
+DEFINIR entrada = 10
+DEFINIR saida = 5
+
+CALCULAR estoque_final = estoque_inicial + entrada - saida
+
+ESCREVA produto
+ESCREVA estoque_final
+
+FIM

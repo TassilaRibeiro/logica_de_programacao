@@ -1,0 +1,8 @@
+INÍCIO
+
+"RECEBER cliente"
+"IDENTIFICAR necessidade"
+"REGISTRAR atendimento"
+"ENCERRAR atendimento"
+
+FIM

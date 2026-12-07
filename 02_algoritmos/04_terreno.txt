@@ -1,0 +1,8 @@
+INÍCIO
+
+DEFINIR largura = 12
+DEFINIR comprimento = 25
+CALCULAR area = largura * comprimento
+ESCREVER area
+
+FIM

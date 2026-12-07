@@ -1,0 +1,12 @@
+ENTRADA
+
+1. Separar os ingredientes
+2. Aquecer a água
+3. Colocar o café no filtro
+4. Despejar a água quente
+5. Aguardar a filtragem
+
+PROCESSAMENTO
+6. Servir o café
+
+SAÍDA

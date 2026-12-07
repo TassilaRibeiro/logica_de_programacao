@@ -1,0 +1,8 @@
+INÍCIO
+
+DEFINIR producao_manha = 120
+DEFINIR producao_tarde = 150
+CALCULAR producao_total = producao_manha + producao_tarde
+ESCREVER producao_total
+
+FIM

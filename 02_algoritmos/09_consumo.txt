@@ -1,0 +1,8 @@
+INÍCIO
+
+DEFINIR distancia = 240
+DEFINIR litros = 20
+CALCULAR consumo = distancia / litros
+ESCREVER consumo
+
+FIM

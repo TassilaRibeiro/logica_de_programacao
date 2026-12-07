@@ -1,0 +1,8 @@
+INÍCIO
+
+DEFINIR horas = 4
+DEFINIR valor_hora = 8
+CALCULAR total = horas * valor_hora
+ESCREVER total
+
+FIM
