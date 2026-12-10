@@ -1,0 +1,6 @@
+a = int(input("Primeiro número inteiro: "))
+b = int(input("Segundo número inteiro: "))
+c = int(input("Terceiro número inteiro: "))
+print("\n")
+print("Cálculo: ",a+b*c)
+print("Cálculo: ",(a+b)*c)
