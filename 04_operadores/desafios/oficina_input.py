@@ -1,0 +1,8 @@
+idade = int(input("Número inteiro positivo: "))
+print("\n")
+print(f"Qual é a sua idade? {idade} anos")
+print("-"*40)
+print("-"*40)
+salario = float(input("Digite o valor do salário: "))
+print("\n")
+print(f"Qual seria o seu salário ideal? R$ {salario}")
