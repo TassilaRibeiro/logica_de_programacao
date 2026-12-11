@@ -1,0 +1,15 @@
+pesquisa = input("Digite uma senha: ")
+resp1 = pesquisa.isdigit()
+resp2 = pesquisa.isalpha()
+resp3 = pesquisa.isalnum() and not (resp1 or resp2)
+
+print(f"A senha {pesquisa} digitada")
+print(f"possui apenas números? {resp1}")
+print(f"possui apenas letras? {resp2}")
+print(f"possui números e letras? {resp3}")
+
+# vier.upper()
+# vor.lower()
+# vor.find()
+# vor.isdigit()
+# vor.isalpha()
